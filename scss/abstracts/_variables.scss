@@ -1,0 +1,66 @@
+// ==========================================================================
+// VARIABLES — Identidad visual "Brasa & Sal"
+// Escuela de gastronomía. Paleta inspirada en el fuego, la brasa y la sal.
+// ==========================================================================
+
+// --- Colores de marca ---
+$color-carbon:    #1A1410; // Fondo profundo, casi negro ahumado
+$color-brasa:     #C8492B; // Rojo brasa — acento principal
+$color-ember:     #E8743B; // Naranja ascua — acento secundario
+$color-sal:       #F4EFE6; // Blanco sal — fondo claro / texto sobre oscuro
+$color-oliva:     #6B7048; // Verde oliva apagado — acento de apoyo
+$color-oro:       #D6A756; // Oro especia — detalles finos
+
+// --- Neutros ---
+$color-humo:      #2B2420; // Superficies oscuras elevadas
+$color-piedra:    #8A7E72; // Texto secundario
+$color-ceniza:    #DDD6CB; // Bordes suaves sobre claro
+
+// --- Roles semánticos ---
+$bg-dark:         $color-carbon;
+$bg-light:        $color-sal;
+$text-on-dark:    $color-sal;
+$text-on-light:   $color-carbon;
+$accent:          $color-brasa;
+$accent-soft:     $color-ember;
+
+// --- Tipografía ---
+$font-display: "Fraunces", "Georgia", serif;        // Titulares con carácter
+$font-body:    "Inter", system-ui, sans-serif;       // Cuerpo legible
+$font-mono:    "Space Mono", "Courier New", monospace; // Datos / etiquetas
+
+// --- Escala tipográfica ---
+$fs-xs:   0.75rem;
+$fs-sm:   0.875rem;
+$fs-base: 1rem;
+$fs-md:   1.25rem;
+$fs-lg:   1.75rem;
+$fs-xl:   2.5rem;
+$fs-2xl:  3.5rem;
+$fs-hero: clamp(2.75rem, 8vw, 6rem);
+
+// --- Espaciado ---
+$space-xs:  0.5rem;
+$space-sm:  1rem;
+$space-md:  2rem;
+$space-lg:  4rem;
+$space-xl:  6rem;
+
+// --- Layout ---
+$container-max: 1200px;
+$radius:        4px;
+$radius-lg:     14px;
+
+// --- Sombras ---
+$shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.25);
+$shadow-card: 0 6px 24px rgba(26, 20, 16, 0.12);
+
+// --- Transiciones ---
+$ease:       cubic-bezier(0.22, 0.61, 0.36, 1);
+$transition: 0.35s $ease;
+
+// --- Breakpoints ---
+$bp-sm: 576px;
+$bp-md: 768px;
+$bp-lg: 992px;
+$bp-xl: 1200px;

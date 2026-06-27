@@ -1,0 +1,76 @@
+// ==========================================================================
+// NAVBAR — sobreescribe estilos genéricos de Bootstrap
+// ==========================================================================
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.navbar.navbar-brasa {
+  background: rgba($color-carbon, 0.92);
+  backdrop-filter: blur(8px);
+  padding-block: $space-sm;
+  transition: background $transition, padding $transition;
+
+  .navbar-brand {
+    @include flex-center(row, 0.6rem);
+    font-family: $font-display;
+    font-weight: 600;
+    font-size: $fs-md;
+    color: $color-sal;
+
+    &__mark {
+      color: $color-ember;
+      animation: flicker 3.5s infinite ease-in-out;
+    }
+  }
+
+  .nav-link {
+    position: relative;
+    color: $color-ceniza;
+    font-size: $fs-sm;
+    font-weight: 500;
+    padding-inline: $space-sm;
+    transition: color $transition;
+    @include focus-ring;
+
+    // Subrayado de brasa que crece desde el centro
+    &::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: 0.2rem;
+      width: 0;
+      height: 2px;
+      background: $color-brasa;
+      transform: translateX(-50%);
+      transition: width $transition;
+    }
+
+    &:hover,
+    &:focus,
+    &.active {
+      color: $color-sal;
+
+      &::after {
+        width: 60%;
+      }
+    }
+
+    &.active::after {
+      background: $color-oro;
+    }
+  }
+
+  // Botón hamburguesa con color de marca
+  .navbar-toggler {
+    border-color: rgba($color-sal, 0.25);
+    @include focus-ring;
+
+    &:focus {
+      box-shadow: none;
+    }
+  }
+
+  .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23F4EFE6' stroke-width='2' stroke-linecap='round' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  }
+}

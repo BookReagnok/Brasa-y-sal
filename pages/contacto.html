@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contacto | Brasa & Sal — Escuela de Gastronomía</title>
+  <meta name="description" content="Agendá una visita o solicitá información sobre los programas de Brasa & Sal. Estamos en la Carrera 13 #85-32, Bogotá. Escribinos y te respondemos en 48 horas.">
+  <meta name="keywords" content="contacto escuela gastronomía, inscripciones cocina Bogotá, visita aula taller">
+  <meta name="author" content="Brasa & Sal">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://brasa-y-sal.vercel.app/pages/contacto.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contacto | Brasa & Sal">
+  <meta property="og:description" content="Agendá una visita a la escuela o pedí información de programas.">
+  <meta property="og:image" content="../assets/img/contacto.svg">
+  <meta property="og:locale" content="es_CO">
+
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,500&family=Inter:wght@400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="../css/style.min.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header>
+    <nav class="navbar navbar-brasa navbar-expand-lg fixed-top" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand" href="../index.html">
+          <span class="navbar-brand__mark" aria-hidden="true">◢</span> Brasa &amp; Sal
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="nav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="programas.html">Programas</a></li>
+            <li class="nav-item"><a class="nav-link" href="metodo.html">Método</a></li>
+            <li class="nav-item"><a class="nav-link" href="equipo.html">Equipo</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero hero--inner" aria-labelledby="page-title">
+      <div class="hero__inner">
+        <span class="hero__eyebrow">Contacto</span>
+        <h1 class="hero__title" id="page-title">Pasá a <em>conocernos</em></h1>
+        <p class="hero__lead">Agendá una visita guiada, probá una clase abierta o pedinos el plan de estudios completo.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="form-title">
+      <div class="section__inner">
+        <div class="split" style="align-items:start;">
+          <div class="split__text reveal">
+            <span class="eyebrow">Escribinos</span>
+            <h2 id="form-title">Solicitá información</h2>
+            <p>Completá el formulario y te contactamos en menos de 48 horas hábiles.</p>
+
+            <form id="form-contacto" class="form-contacto" style="margin-top:2rem;" novalidate>
+              <div>
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+              </div>
+              <div>
+                <label for="email">Correo</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+              </div>
+              <div>
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" autocomplete="tel">
+              </div>
+              <div>
+                <label for="programa">Programa de interés</label>
+                <select id="programa" name="programa" required>
+                  <option value="">Elegí una opción</option>
+                  <option>Cocina al fuego</option>
+                  <option>Panadería artesanal</option>
+                  <option>Pastelería de autor</option>
+                  <option>Iniciación sommelier</option>
+                </select>
+              </div>
+              <div class="form-contacto__full">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" required></textarea>
+              </div>
+              <div class="form-contacto__full">
+                <button type="submit" class="btn-brasa">Enviar solicitud</button>
+                <p id="form-status" role="status" aria-live="polite" style="margin-top:1rem;font-size:0.9rem;"></p>
+              </div>
+            </form>
+          </div>
+
+          <aside class="reveal">
+            <div class="info-box">
+              <div class="info-box__item">
+                <h4>Dirección</h4>
+                <p>Carrera 13 #85-32<br>Chapinero, Bogotá D.C.</p>
+              </div>
+              <div class="info-box__item">
+                <h4>Horario</h4>
+                <p>Lunes a sábado<br>8:00 a 18:00</p>
+              </div>
+              <div class="info-box__item">
+                <h4>Teléfono</h4>
+                <p><a href="tel:+5716000000" style="color:#F4EFE6;">+57 1 600 0000</a></p>
+              </div>
+              <div class="info-box__item">
+                <h4>Correo</h4>
+                <p><a href="mailto:hola@brasaysal.co" style="color:#F4EFE6;">hola@brasaysal.co</a></p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <p class="site-footer__brand">Brasa <span>&amp;</span> Sal</p>
+        <p>Escuela de gastronomía. Carrera 13 #85-32, Bogotá, Colombia.</p>
+      </div>
+      <div class="site-footer__col">
+        <h4>Navegación</h4>
+        <a href="../index.html">Inicio</a>
+        <a href="programas.html">Programas</a>
+        <a href="metodo.html">Método</a>
+        <a href="equipo.html">Equipo</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>Contacto</h4>
+        <a href="tel:+5716000000">+57 1 600 0000</a>
+        <a href="mailto:hola@brasaysal.co">hola@brasaysal.co</a>
+        <a href="contacto.html">Agendá una visita</a>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© <span id="year">2026</span> Brasa &amp; Sal. Todos los derechos reservados.</span>
+      <span>Hecho con brasa en Bogotá</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

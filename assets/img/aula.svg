@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Aulas taller">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#2B2420"/><stop offset="1" stop-color="#1A1410"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/>
+<circle cx="640" cy="120" r="70" fill="#E8743B" opacity="0.35"/>
+<circle cx="120" cy="500" r="110" fill="#D6A756" opacity="0.18"/>
+<text x="50" y="320" font-family="Georgia,serif" font-size="46" fill="#F4EFE6" font-weight="600">Aulas taller</text>
+<text x="52" y="360" font-family="monospace" font-size="18" fill="#DDD6CB" letter-spacing="3">BRASA &amp; SAL</text>
+</svg>

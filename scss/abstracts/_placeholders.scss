@@ -1,0 +1,37 @@
+// ==========================================================================
+// PLACEHOLDERS — usados con @extend
+// ==========================================================================
+@use "variables" as *;
+@use "mixins" as *;
+
+// Tarjeta base reutilizable
+%card-base {
+  background: $color-sal;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-card;
+  overflow: hidden;
+  transition: transform $transition, box-shadow $transition;
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: $shadow-soft;
+  }
+}
+
+// Bloque de sección con respiración vertical
+%section-pad {
+  padding-block: $space-xl;
+
+  @include respond(md) {
+    padding-block: calc(#{$space-xl} + 2rem);
+  }
+}
+
+// Título de sección con la misma firma visual
+%section-title {
+  font-family: $font-display;
+  font-weight: 600;
+  font-size: $fs-xl;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}

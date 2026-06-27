@@ -1,0 +1,77 @@
+// ==========================================================================
+// SECCIONES Y GRIDS
+// ==========================================================================
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+@use "../abstracts/placeholders" as *;
+
+.section {
+  @extend %section-pad;
+
+  &--dark {
+    background: $color-carbon;
+    color: $text-on-dark;
+  }
+
+  &__inner {
+    @include container;
+  }
+
+  &__head {
+    max-width: 60ch;
+    margin-bottom: $space-lg;
+
+    h2 {
+      @extend %section-title;
+    }
+
+    p {
+      margin-top: $space-sm;
+      color: $color-piedra;
+    }
+  }
+
+  &--dark &__head p {
+    color: $color-ceniza;
+  }
+}
+
+// Grid auto-responsivo de tarjetas
+.grid-cards {
+  display: grid;
+  gap: $space-md;
+  grid-template-columns: 1fr;
+
+  @include respond(sm) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include respond(lg) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+// Bloque de dos columnas (texto + media)
+.split {
+  display: grid;
+  gap: $space-lg;
+  align-items: center;
+
+  @include respond(md) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  &__media img {
+    border-radius: $radius-lg;
+    box-shadow: $shadow-soft;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+
+  h2 { @extend %section-title; }
+
+  p { margin-top: $space-sm; }
+
+  &__cta { margin-top: $space-md; }
+}

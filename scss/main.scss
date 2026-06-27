@@ -1,0 +1,43 @@
+// ==========================================================================
+// MAIN — punto de entrada SASS
+// Escuela de gastronomía "Brasa & Sal"
+// Importa todos los partials siguiendo la arquitectura 7-1 simplificada.
+// ==========================================================================
+
+// 1. Abstracts (variables, mixins, placeholders — no generan CSS)
+@use "abstracts/variables";
+@use "abstracts/mixins";
+@use "abstracts/placeholders";
+
+// 2. Base
+@use "base/reset";
+@use "base/typography";
+@use "base/animations";
+
+// 3. Layout
+@use "layout/hero";
+@use "layout/sections";
+@use "layout/footer";
+
+// 4. Components
+@use "components/navbar";
+@use "components/buttons";
+@use "components/cards";
+
+// 5. Pages
+@use "pages/pages";
+
+// Utilidad: skip link de accesibilidad
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  z-index: 999;
+  padding: 0.75rem 1.25rem;
+  background: #1A1410;
+  color: #F4EFE6;
+
+  &:focus {
+    left: 0;
+  }
+}

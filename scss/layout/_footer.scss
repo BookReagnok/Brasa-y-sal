@@ -1,0 +1,64 @@
+// ==========================================================================
+// FOOTER
+// ==========================================================================
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.site-footer {
+  background: $color-carbon;
+  color: $color-ceniza;
+  padding-block: $space-lg $space-md;
+
+  &__inner {
+    @include container;
+    display: grid;
+    gap: $space-md;
+
+    @include respond(md) {
+      grid-template-columns: 1.4fr 1fr 1fr;
+    }
+  }
+
+  &__brand {
+    font-family: $font-display;
+    font-size: $fs-lg;
+    color: $color-sal;
+
+    span { color: $color-ember; }
+  }
+
+  &__col h4 {
+    font-family: $font-mono;
+    font-size: $fs-xs;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: $color-oro;
+    margin-bottom: $space-sm;
+  }
+
+  &__col a {
+    display: block;
+    padding-block: 0.3rem;
+    color: $color-ceniza;
+    font-size: $fs-sm;
+    transition: color $transition, padding-left $transition;
+
+    &:hover {
+      color: $color-sal;
+      padding-left: 0.4rem;
+    }
+  }
+
+  &__bottom {
+    @include container;
+    margin-top: $space-md;
+    padding-top: $space-md;
+    border-top: 1px solid rgba($color-sal, 0.1);
+    @include flex-center(row);
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: $space-sm;
+    font-size: $fs-xs;
+    color: $color-piedra;
+  }
+}

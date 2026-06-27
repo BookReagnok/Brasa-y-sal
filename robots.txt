@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://brasa-y-sal.vercel.app/sitemap.xml
